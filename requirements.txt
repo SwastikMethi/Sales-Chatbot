@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+httpx
+sounddevice
+soundfile
+pydub
+simpleaudio
+keyboard
+sarvamai
+openai
+guardrails-ai
+numpy
+pydantic
